@@ -1,0 +1,8 @@
+requirements_code = """
+streamlit
+pandas
+"""
+
+with open("requirements.txt", "w", encoding="utf-8") as f:
+    f.write(requirements_code.strip())
+print("Plik requirements.txt został pomyślnie utworzony.")
